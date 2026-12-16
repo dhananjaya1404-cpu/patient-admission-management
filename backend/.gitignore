@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite3
+
+# Secrets
+.env
+.env.*
+
+# Editor/system
+.vscode/
+.DS_Store
