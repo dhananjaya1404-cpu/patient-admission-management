@@ -25,7 +25,7 @@ origins = os.getenv(
 ).split(",")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[item.strip() for item in origins if item.strip()],
+    allow_origins="https://patient-admission-frontend-jb7i.onrender.com",
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
